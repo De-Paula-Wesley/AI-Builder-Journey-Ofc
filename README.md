@@ -1,29 +1,68 @@
-# AI Builder Journey
+# 🤖 AI Builder Journey
 
 Sou um profissional em transição de Team Leader de CX para Engenharia de IA, Automação e Dados, documentando publicamente minha evolução através da AI Builder Journey.
-
 Tenho como objetivo com esse repositório, documentar toda minha jornada de aprendizagem durante os próximos meses, incluindo projetos, desafios, estudos e soluções desenvolvidas.
-
 Ao final desta jornada pretendo ser capaz de desenvolver soluções utilizando Python, SQL, IA Generativa e automações empresariais.
 
-## Roadmap
+## 📅 Roadmap
 
-- [x] Ambiente configurado - (01/07)
+- ✅ Ambiente configurado
 
-- [x] Git - (01/07)
+- ✅ Git
 
-- [x] GitHub - (01/07)
+- ✅ GitHub
 
-- [ ] Python - (02/07 até 10/07)
+- 🐍 Python - 🟨 Em andamento
 
-- [ ] SQL - (10/07 até 17/07)
+- 🗄️ SQL - (10/07 até 17/07)
 
-- [ ] APIs - (17/07 até 24/07)
+- 🔄 APIs - (17/07 até 24/07)
 
-- [ ] Dados - (24/07 até 31/07) 
+- 📈 Dados - (24/07 até 31/07) 
 
-- [ ] Automação - (01/08 até 15/08)
+- ⚡ Automação - (01/08 até 15/08)
 
-- [ ] IA - (15/08 até 15/09)
+- 🤖 IA - (15/08 até 15/09)
 
-- [ ] Projeto Final - (Último trimestre)
+- 🚀 Projeto Final - (Último trimestre)
+
+
+## Tecnologias
+
+🐍 Python 
+🔗 Git 
+🐙 GitHub
+💻 VS Code
+
+(em breve) ⏳
+
+🗄️ SQL
+📦 Docker
+📊 Power BI
+📈 BigQuery
+📡 n8n
+🤖 OpenAI API
+
+
+## Structure
+
+00-Foundations 📂📤
+Arquivos da formação inicial
+
+01-Python 📂📤
+Projetos Python
+
+02-SQL 📂📤
+Projetos SQL
+
+03-Projects 📂📤
+Acervo dos projetos realizos ao longo da minha jornada de estudos
+
+04-Automation 📂📤
+Testes, usos e projetos de automação relacionadas a IA e outras ferramentas.
+
+05-AI 📂📤
+Trabalhos, estudos e conhecimento adquirido sobre o universo das IAs.
+
+06-Portfolio 💼📤
+Portfólio com bases de exemplo, projetos, pesquisas e correlacionados.
