@@ -50,7 +50,6 @@ AI-Builder-Journey-Ofc/
 ├── skills/                          Skills do agente (plano de estudos, destravar desafios, etc.)
 └── docs/                            Documentação e glossário
 ```
-etos Python
 
 02-SQL 📂📤
 Projetos SQL
@@ -66,4 +65,3 @@ Trabalhos, estudos e conhecimento adquirido sobre o universo das IAs.
 
 06-Portfolio 💼📤
 Portfólio com bases de exemplo, projetos, pesquisas e correlacionados.
->>>>>>> f08a06195da517a72de45ce6f86aacad8071373e
