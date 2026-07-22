@@ -50,6 +50,8 @@ AI-Builder-Journey-Ofc/
 ├── skills/                          Skills do agente (plano de estudos, destravar desafios, etc.)
 └── docs/                            Documentação e glossário
 ```
+01-Python 📂📤
+Projetos em Python
 
 02-SQL 📂📤
 Projetos SQL
